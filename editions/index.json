@@ -2,6 +2,24 @@
  "schema_version": 1,
  "editions": [
   {
+   "date": "2026-11-21",
+   "title": "Courts are setting terms for AI, one fact-bound ruling at a time",
+   "standfirst": "The High Court has let two litigants in person recover £1,488 for an AI research subscription, a small sum that tests how courts will treat AI tools as ordinary costs.",
+   "stories": [
+    "LN-20261121-039",
+    "LN-20261121-032",
+    "LN-20261121-062",
+    "LN-20261121-005",
+    "LN-20261121-038",
+    "LN-20261121-011",
+    "LN-20261121-131",
+    "LN-20261121-046",
+    "LN-20261121-069",
+    "LN-20261121-029"
+   ],
+   "path": "editions/daily/2026-11-21.md"
+  },
+  {
    "date": "2026-11-20",
    "title": "A cyber fine upheld puts supplier risk on the partners' desks",
    "standfirst": "The First-tier Tribunal has upheld a £60,000 Information Commissioner's Office fine on DPP Law, and its deterrence reasoning points at firms that rely on external suppliers.",
