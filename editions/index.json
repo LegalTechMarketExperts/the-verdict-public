@@ -2,6 +2,21 @@
  "schema_version": 1,
  "editions": [
   {
+   "date": "2026-11-28",
+   "title": "Solicitors should plan for the FCA as their AML supervisor",
+   "standfirst": "Treasury minister Lucy Rigby has told MPs that solicitors will not be carved out when anti-money laundering oversight moves from the SRA to the FCA.",
+   "stories": [
+    "LN-20261128-035",
+    "LN-20261128-036",
+    "LN-20261128-076",
+    "LN-20261128-039",
+    "LN-20261128-015",
+    "LN-20261128-037",
+    "LN-20261128-021"
+   ],
+   "path": "editions/daily/2026-11-28.md"
+  },
+  {
    "date": "2026-11-27",
    "title": "An AI-run law firm claims growth; the regulatory question stays open",
    "standfirst": "Kyra Law says AI runs its administration for more than 150 clients on fixed fees, but the figures are its founders' own and the firm is not currently regulated.",
