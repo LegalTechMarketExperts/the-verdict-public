@@ -2,6 +2,20 @@
  "schema_version": 1,
  "editions": [
   {
+   "date": "2026-11-22",
+   "title": "Tesla answers an AI copyright claim with a paper trail",
+   "standfirst": "Tesla says a licensed Adobe image and Photoshop's generative fill defeat Alcon Entertainment's copyright claim, while Cravath resets associate pay.",
+   "stories": [
+    "LN-20261122-011",
+    "LN-20261122-018",
+    "LN-20261122-008",
+    "LN-20261122-010",
+    "LN-20261122-004",
+    "LN-20261122-012"
+   ],
+   "path": "editions/daily/2026-11-22.md"
+  },
+  {
    "date": "2026-11-21",
    "title": "Courts are setting terms for AI, one fact-bound ruling at a time",
    "standfirst": "The High Court has let two litigants in person recover £1,488 for an AI research subscription, a small sum that tests how courts will treat AI tools as ordinary costs.",
