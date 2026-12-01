@@ -2,6 +2,43 @@
  "schema_version": 1,
  "editions": [
   {
+   "date": "2026-11-24",
+   "title": "AI-driven litigation gets a price list as Weil's partners scatter",
+   "standfirst": "Conclusive Legal, an SRA-regulated AI-driven firm, has published fixed litigation fees from £795, giving buyers a price to set against hourly work.",
+   "stories": [
+    "LN-20261124-087",
+    "LN-20261124-015",
+    "LN-20261124-013",
+    "LN-20261124-020",
+    "LN-20261124-019",
+    "LN-20261124-012",
+    "LN-20261124-044",
+    "LN-20261124-043",
+    "LN-20261124-090",
+    "LN-20261124-005",
+    "LN-20261124-026",
+    "LN-20261124-017"
+   ],
+   "path": "editions/daily/2026-11-24.md"
+  },
+  {
+   "date": "2026-11-23",
+   "title": "MPs reach for client account interest to fund a legal service",
+   "standfirst": "The Commons justice committee's national legal service, partly funded by interest on lawyers' client accounts, has drawn Law Society opposition before it has left the page.",
+   "stories": [
+    "LN-20261123-005",
+    "LN-20261123-030",
+    "LN-20261123-069",
+    "LN-20261123-058",
+    "LN-20261123-041",
+    "LN-20261123-056",
+    "LN-20261123-068",
+    "LN-20261123-027",
+    "LN-20261123-070"
+   ],
+   "path": "editions/daily/2026-11-23.md"
+  },
+  {
    "date": "2026-11-22",
    "title": "Tesla answers an AI copyright claim with a paper trail",
    "standfirst": "Tesla says a licensed Adobe image and Photoshop's generative fill defeat Alcon Entertainment's copyright claim, while Cravath resets associate pay.",
