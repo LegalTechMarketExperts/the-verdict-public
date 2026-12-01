@@ -2,6 +2,57 @@
  "schema_version": 1,
  "editions": [
   {
+   "date": "2026-12-01",
+   "title": "The SRA wants to supervise risk before harm arrives",
+   "standfirst": "The SRA's draft strategy would place supervisors in firms it judges a future risk, with consultation open to 22 February 2027.",
+   "stories": [
+    "LN-20261201-045",
+    "LN-20261201-008",
+    "LN-20261201-046",
+    "LN-20261201-121",
+    "LN-20261201-058",
+    "LN-20261201-135",
+    "LN-20261201-036",
+    "LN-20261201-117",
+    "LN-20261201-001",
+    "LN-20261201-021",
+    "LN-20261201-061",
+    "LN-20261201-002"
+   ],
+   "path": "editions/daily/2026-12-01.md"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Courts eye limits on AI output while vendors mark own work",
+   "standfirst": "Master of the Rolls Sir Colin Birss floats word or page limits for AI-generated court filings, while Thomson Reuters says its own legal model competes with frontier rivals.",
+   "stories": [
+    "LN-20261130-042",
+    "LN-20261130-030",
+    "LN-20261130-018",
+    "LN-20261130-036",
+    "LN-20261130-037",
+    "LN-20261130-032",
+    "LN-20261130-004",
+    "LN-20261130-035",
+    "LN-20261130-038",
+    "LN-20261130-024",
+    "LN-20261130-026"
+   ],
+   "path": "editions/daily/2026-11-30.md"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Courts now ask who reviewed the AI output",
+   "standfirst": "The Tenth Circuit's reported rule on human review of AI-assisted filings puts the sign-off, not the software, in front of the court.",
+   "stories": [
+    "LN-20261129-001",
+    "LN-20261129-002",
+    "LN-20261129-005",
+    "LN-20261129-006"
+   ],
+   "path": "editions/daily/2026-11-29.md"
+  },
+  {
    "date": "2026-11-28",
    "title": "Solicitors should plan for the FCA as their AML supervisor",
    "standfirst": "Treasury minister Lucy Rigby has told MPs that solicitors will not be carved out when anti-money laundering oversight moves from the SRA to the FCA.",
