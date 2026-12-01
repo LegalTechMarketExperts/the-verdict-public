@@ -2,6 +2,48 @@
  "schema_version": 1,
  "editions": [
   {
+   "date": "2026-11-26",
+   "title": "The SRA restates old rules, and enforcement is the test",
+   "standfirst": "The Solicitors Regulation Authority has gathered its guidance on SLAPPs, NDAs and intimidation into one statement, while the government prepares to void some NDA confidentiality clauses from January 2027.",
+   "stories": [
+    "LN-20261126-009",
+    "LN-20261126-005",
+    "LN-20261126-053",
+    "LN-20261126-095",
+    "LN-20261126-007",
+    "LN-20261126-143",
+    "LN-20261126-087",
+    "LN-20261126-021",
+    "LN-20261126-002",
+    "LN-20261126-170",
+    "LN-20261126-020",
+    "LN-20261126-019",
+    "LN-20261126-055",
+    "LN-20261126-083",
+    "LN-20261126-096",
+    "LN-20261126-141"
+   ],
+   "path": "editions/daily/2026-11-26.md"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "The SRA wants the Supreme Court to settle privilege",
+   "standfirst": "The High Court has held that the SRA cannot reach privileged material in its investigations, and the regulator is heading for the Supreme Court.",
+   "stories": [
+    "LN-20261125-002",
+    "LN-20261125-007",
+    "LN-20261125-142",
+    "LN-20261125-041",
+    "LN-20261125-093",
+    "LN-20261125-167",
+    "LN-20261124-088",
+    "LN-20261125-026",
+    "LN-20261125-046",
+    "LN-20261125-166"
+   ],
+   "path": "editions/daily/2026-11-25.md"
+  },
+  {
    "date": "2026-11-24",
    "title": "AI-driven litigation gets a price list as Weil's partners scatter",
    "standfirst": "Conclusive Legal, an SRA-regulated AI-driven firm, has published fixed litigation fees from £795, giving buyers a price to set against hourly work.",
