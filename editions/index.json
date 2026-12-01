@@ -2,6 +2,24 @@
  "schema_version": 1,
  "editions": [
   {
+   "date": "2026-11-27",
+   "title": "An AI-run law firm claims growth; the regulatory question stays open",
+   "standfirst": "Kyra Law says AI runs its administration for more than 150 clients on fixed fees, but the figures are its founders' own and the firm is not currently regulated.",
+   "stories": [
+    "LN-20261127-061",
+    "LN-20261127-031",
+    "LN-20261127-105",
+    "LN-20261127-032",
+    "LN-20261127-048",
+    "LN-20261127-076",
+    "LN-20261127-080",
+    "LN-20261127-015",
+    "LN-20261127-021",
+    "LN-20261127-090"
+   ],
+   "path": "editions/daily/2026-11-27.md"
+  },
+  {
    "date": "2026-11-26",
    "title": "The SRA restates old rules, and enforcement is the test",
    "standfirst": "The Solicitors Regulation Authority has gathered its guidance on SLAPPs, NDAs and intimidation into one statement, while the government prepares to void some NDA confidentiality clauses from January 2027.",
