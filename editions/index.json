@@ -2,6 +2,20 @@
  "schema_version": 1,
  "editions": [
   {
+   "date": "2026-12-07",
+   "title": "AI profit claims come easiest to firms that charge fixed fees",
+   "standfirst": "Danielle Cohen, a Law Society council member, says AI has raised profits at her fixed-fee immigration firm, a claim worth testing before it becomes a pricing argument.",
+   "stories": [
+    "LN-20261207-059",
+    "LN-20261207-018",
+    "LN-20261207-012",
+    "LN-20261207-017",
+    "LN-20261207-046",
+    "LN-20261207-038"
+   ],
+   "path": "editions/daily/2026-12-07.md"
+  },
+  {
    "date": "2026-12-06",
    "title": "Amazon wants to host legal AI, not just sell it",
    "standfirst": "Amazon Web Services says its new legal agents in AWS Quick come with Thomson Reuters, Harvey and Clio as named partners, and the buying route may matter more than the agents.",
