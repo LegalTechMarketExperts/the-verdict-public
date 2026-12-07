@@ -2,6 +2,26 @@
  "schema_version": 1,
  "editions": [
   {
+   "date": "2026-12-03",
+   "title": "Regulators now want to know who pays for volume claims",
+   "standfirst": "The FCA's interim market study puts motor finance claims firms' funding under scrutiny, with portfolio litigation funding possibly next.",
+   "stories": [
+    "LN-20261203-129",
+    "LN-20261203-088",
+    "LN-20261203-116",
+    "LN-20261203-027",
+    "LN-20261203-033",
+    "LN-20261203-038",
+    "LN-20261203-134",
+    "LN-20261203-020",
+    "LN-20261203-010",
+    "LN-20261203-136",
+    "LN-20261203-128",
+    "LN-20261203-021"
+   ],
+   "path": "editions/daily/2026-12-03.md"
+  },
+  {
    "date": "2026-12-02",
    "title": "Insurers, not regulators, may set law firms' security baseline",
    "standfirst": "Leaked records put criminal group Luna Moth's ransom take at $207m in six months, while the SRA pauses half its investigations.",
