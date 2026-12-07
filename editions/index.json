@@ -2,6 +2,25 @@
  "schema_version": 1,
  "editions": [
   {
+   "date": "2026-12-02",
+   "title": "Insurers, not regulators, may set law firms' security baseline",
+   "standfirst": "Leaked records put criminal group Luna Moth's ransom take at $207m in six months, while the SRA pauses half its investigations.",
+   "stories": [
+    "LN-20261202-071",
+    "LN-20261202-172",
+    "LN-20261202-169",
+    "LN-20261202-093",
+    "LN-20261202-171",
+    "LN-20261202-030",
+    "LN-20261202-022",
+    "LN-20261202-170",
+    "LN-20261202-061",
+    "LN-20261202-012",
+    "LN-20261202-147"
+   ],
+   "path": "editions/daily/2026-12-02.md"
+  },
+  {
    "date": "2026-12-01",
    "title": "The SRA wants to supervise risk before harm arrives",
    "standfirst": "The SRA's draft strategy would place supervisors in firms it judges a future risk, with consultation open to 22 February 2027.",
