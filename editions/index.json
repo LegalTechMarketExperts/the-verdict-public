@@ -2,6 +2,58 @@
  "schema_version": 1,
  "editions": [
   {
+   "date": "2026-12-06",
+   "title": "Amazon wants to host legal AI, not just sell it",
+   "standfirst": "Amazon Web Services says its new legal agents in AWS Quick come with Thomson Reuters, Harvey and Clio as named partners, and the buying route may matter more than the agents.",
+   "stories": [
+    "LN-20261206-036",
+    "LN-20261206-009",
+    "LN-20261206-035",
+    "LN-20261206-032",
+    "LN-20261206-011",
+    "LN-20261206-033",
+    "LN-20261206-044"
+   ],
+   "path": "editions/daily/2026-12-06.md"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "The SRA's backlog is now a privilege question",
+   "standfirst": "The SRA has paused about 1,000 cases while its Carter-Ruck privilege appeal runs, and Simpson Thacher is building AI on its own deals.",
+   "stories": [
+    "LN-20261205-025",
+    "LN-20261205-022",
+    "LN-20261205-113",
+    "LN-20261205-037",
+    "LN-20261205-004",
+    "LN-20261205-028",
+    "LN-20261205-134",
+    "LN-20261205-012",
+    "LN-20261205-036",
+    "LN-20261205-010",
+    "LN-20261205-129",
+    "LN-20261205-021"
+   ],
+   "path": "editions/daily/2026-12-05.md"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "Simpson Thacher prices its AI ambition in lawyer hours",
+   "standfirst": "Simpson Thacher is paying for its own legal AI in the one currency a firm cannot easily recover: fee-earner time.",
+   "stories": [
+    "LN-20261204-143",
+    "LN-20261204-035",
+    "LN-20261204-161",
+    "LN-20261204-017",
+    "LN-20261204-011",
+    "LN-20261204-032",
+    "LN-20261204-183",
+    "LN-20261204-052",
+    "LN-20261204-106"
+   ],
+   "path": "editions/daily/2026-12-04.md"
+  },
+  {
    "date": "2026-12-03",
    "title": "Regulators now want to know who pays for volume claims",
    "standfirst": "The FCA's interim market study puts motor finance claims firms' funding under scrutiny, with portfolio litigation funding possibly next.",
