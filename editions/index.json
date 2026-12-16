@@ -2,6 +2,46 @@
  "schema_version": 1,
  "editions": [
   {
+   "date": "2026-12-12",
+   "title": "Courts narrow AI copyright claims while tribunals and firms adopt AI",
+   "standfirst": "The Court of Appeal's dismissal of Getty Images' appeal against Stability AI narrows one copyright route against AI developers in England and Wales.",
+   "stories": [
+    "LN-20261212-064",
+    "LN-20261212-067",
+    "LN-20261212-039",
+    "LN-20261212-048",
+    "LN-20261212-002",
+    "LN-20261212-109",
+    "LN-20261212-091",
+    "LN-20261212-108",
+    "LN-20261212-119",
+    "LN-20261212-033",
+    "LN-20261212-034",
+    "LN-20261212-087"
+   ],
+   "path": "editions/daily/2026-12-12.md"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Government eyes a privilege statute as the SRA's appeal looms",
+   "standfirst": "A minister has put legislation on privilege on the table before the Supreme Court has ruled on the SRA's appeal.",
+   "stories": [
+    "LN-20261211-060",
+    "LN-20261211-166",
+    "LN-20261211-147",
+    "LN-20261211-051",
+    "LN-20261211-046",
+    "LN-20261211-145",
+    "LN-20261211-031",
+    "LN-20261211-029",
+    "LN-20261211-057",
+    "LN-20261211-164",
+    "LN-20261211-169",
+    "LN-20261211-140"
+   ],
+   "path": "editions/daily/2026-12-11.md"
+  },
+  {
    "date": "2026-12-10",
    "title": "Ministers split on SRA privilege powers, leaving judges to decide",
    "standfirst": "The SRA's push to compel privileged documents now faces a divided government and an April Supreme Court appeal, with around 1,000 investigations under review.",
