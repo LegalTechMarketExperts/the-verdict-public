@@ -2,6 +2,41 @@
  "schema_version": 1,
  "editions": [
   {
+   "date": "2026-12-15",
+   "title": "Courts now plan for AI-drafted papers from litigants in person",
+   "standfirst": "The senior judiciary of England and Wales has issued guidance on how litigants in person should use AI, and judges will weigh it.",
+   "stories": [
+    "LN-20261215-209",
+    "LN-20261215-170",
+    "LN-20261215-101",
+    "LN-20261215-018",
+    "LN-20261215-175",
+    "LN-20261215-133",
+    "LN-20261215-190",
+    "LN-20261215-134",
+    "LN-20261215-194",
+    "LN-20261215-228"
+   ],
+   "path": "editions/daily/2026-12-15.md"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Getty loses, and AI training stays unresolved in the UK",
+   "standfirst": "The Court of Appeal's dismissal of Getty Images' secondary copyright claims against Stability AI settles one statutory route and leaves offshore training for another case.",
+   "stories": [
+    "LN-20261214-047",
+    "LN-20261214-008",
+    "LN-20261214-011",
+    "LN-20261214-012",
+    "LN-20261214-013",
+    "LN-20261214-044",
+    "LN-20261214-059",
+    "LN-20261214-060",
+    "LN-20261214-062"
+   ],
+   "path": "editions/daily/2026-12-14.md"
+  },
+  {
    "date": "2026-12-12",
    "title": "Courts narrow AI copyright claims while tribunals and firms adopt AI",
    "standfirst": "The Court of Appeal's dismissal of Getty Images' appeal against Stability AI narrows one copyright route against AI developers in England and Wales.",
