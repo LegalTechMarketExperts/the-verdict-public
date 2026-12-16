@@ -2,6 +2,25 @@
  "schema_version": 1,
  "editions": [
   {
+   "date": "2026-12-09",
+   "title": "Capital is coming for volume legal work, from both ends",
+   "standfirst": "Clyde & Co is sounding out outside investment for its £120m UK casualty practice, while a failed claims firm shows what funders can leave behind.",
+   "stories": [
+    "LN-20261209-086",
+    "LN-20261209-061",
+    "LN-20261209-057",
+    "LN-20261209-041",
+    "LN-20261209-094",
+    "LN-20261209-065",
+    "LN-20261209-021",
+    "LN-20261209-160",
+    "LN-20261209-107",
+    "LN-20261209-064",
+    "LN-20261209-067"
+   ],
+   "path": "editions/daily/2026-12-09.md"
+  },
+  {
    "date": "2026-12-08",
    "title": "An investor's vendor switch is a reference, not a test",
    "standfirst": "Bill Ackman says Pershing Square's legal team has moved from Harvey to Legora, a company his firm backed with $20m.",
