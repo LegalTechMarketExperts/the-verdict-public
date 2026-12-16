@@ -2,6 +2,26 @@
  "schema_version": 1,
  "editions": [
   {
+   "date": "2026-12-08",
+   "title": "An investor's vendor switch is a reference, not a test",
+   "standfirst": "Bill Ackman says Pershing Square's legal team has moved from Harvey to Legora, a company his firm backed with $20m.",
+   "stories": [
+    "LN-20261208-022",
+    "LN-20261208-021",
+    "LN-20261208-045",
+    "LN-20261208-020",
+    "LN-20261208-025",
+    "LN-20261208-052",
+    "LN-20261208-051",
+    "LN-20261208-054",
+    "LN-20261208-088",
+    "LN-20261208-081",
+    "LN-20261208-176",
+    "LN-20261207-013"
+   ],
+   "path": "editions/daily/2026-12-08.md"
+  },
+  {
    "date": "2026-12-07",
    "title": "AI profit claims come easiest to firms that charge fixed fees",
    "standfirst": "Danielle Cohen, a Law Society council member, says AI has raised profits at her fixed-fee immigration firm, a claim worth testing before it becomes a pricing argument.",
