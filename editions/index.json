@@ -2,6 +2,25 @@
  "schema_version": 1,
  "editions": [
   {
+   "date": "2026-12-16",
+   "title": "Ministers stop resisting SRA access to privileged material",
+   "standfirst": "Lord Chancellor Alex Norris has corrected his evidence to MPs on whether the SRA may read legally privileged material without client consent.",
+   "stories": [
+    "LN-20261216-155",
+    "LN-20261216-042",
+    "LN-20261216-190",
+    "LN-20261216-104",
+    "LN-20261216-055",
+    "LN-20261216-154",
+    "LN-20261216-101",
+    "LN-20261216-206",
+    "LN-20261216-089",
+    "LN-20261216-174",
+    "LN-20261216-090"
+   ],
+   "path": "editions/daily/2026-12-16.md"
+  },
+  {
    "date": "2026-12-15",
    "title": "Courts now plan for AI-drafted papers from litigants in person",
    "standfirst": "The senior judiciary of England and Wales has issued guidance on how litigants in person should use AI, and judges will weigh it.",
