@@ -2,6 +2,27 @@
  "schema_version": 1,
  "editions": [
   {
+   "date": "2026-12-10",
+   "title": "Ministers split on SRA privilege powers, leaving judges to decide",
+   "standfirst": "The SRA's push to compel privileged documents now faces a divided government and an April Supreme Court appeal, with around 1,000 investigations under review.",
+   "stories": [
+    "LN-20261210-083",
+    "LN-20261210-055",
+    "LN-20261210-085",
+    "LN-20261210-082",
+    "LN-20261210-066",
+    "LN-20261210-047",
+    "LN-20261210-087",
+    "LN-20261210-022",
+    "LN-20261210-038",
+    "LN-20261210-028",
+    "LN-20261210-006",
+    "LN-20261210-034",
+    "LN-20261210-023"
+   ],
+   "path": "editions/daily/2026-12-10.md"
+  },
+  {
    "date": "2026-12-09",
    "title": "Capital is coming for volume legal work, from both ends",
    "standfirst": "Clyde & Co is sounding out outside investment for its £120m UK casualty practice, while a failed claims firm shows what funders can leave behind.",
