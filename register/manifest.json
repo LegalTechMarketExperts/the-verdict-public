@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-12-19T06:38:48+00:00",
+  "generated": "2026-12-20T06:37:12+00:00",
   "product": "The Verdict by The LegalTech Market Experts",
   "window_days": 90,
   "days": [
@@ -160,7 +160,8 @@
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
   ],
   "months": [
     "2026-07",
@@ -170,7 +171,7 @@
     "2026-11",
     "2026-12"
   ],
-  "count": 5299,
-  "total": 5936,
+  "count": 5322,
+  "total": 5961,
   "corrections": "jeremy.hill@theverdict.news"
 }
