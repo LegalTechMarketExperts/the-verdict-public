@@ -2,6 +2,26 @@
  "schema_version": 1,
  "editions": [
   {
+   "date": "2026-12-28",
+   "title": "Law firms now sell managed services, with AI in the brochure",
+   "standfirst": "DWF says it supplies eDiscovery and managed review on three UK Crown Commercial Service frameworks, while an Arkansas challenge tests whether lawyers can be sanctioned before a hearing.",
+   "stories": [
+    "LN-20261228-025",
+    "LN-20261228-021",
+    "LN-20261228-022",
+    "LN-20261228-023",
+    "LN-20261228-077",
+    "LN-20261228-072",
+    "LN-20261228-024",
+    "LN-20261228-026",
+    "LN-20261228-049",
+    "LN-20261228-032",
+    "LN-20261228-027",
+    "LN-20261228-029"
+   ],
+   "path": "editions/daily/2026-12-28.md"
+  },
+  {
    "date": "2026-12-25",
    "title": "AI copyright cases now turn on evidence, not principle",
    "standfirst": "Judge Chhabria's order letting Meta question the co-author of a market dilution paper puts the funding behind plaintiffs' evidence in play.",
