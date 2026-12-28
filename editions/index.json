@@ -2,6 +2,44 @@
  "schema_version": 1,
  "editions": [
   {
+   "date": "2026-12-24",
+   "title": "Courts are putting a price on unverified AI work",
+   "standfirst": "Judges in New Jersey and at the Employment Appeal Tribunal are attaching specific consequences to AI in the papers put before them.",
+   "stories": [
+    "LN-20261224-005",
+    "LN-20261224-021",
+    "LN-20261224-061",
+    "LN-20261224-020",
+    "LN-20261224-112",
+    "LN-20261224-076",
+    "LN-20261224-091",
+    "LN-20261224-094",
+    "LN-20261224-054",
+    "LN-20261224-066",
+    "LN-20261224-071"
+   ],
+   "path": "editions/daily/2026-12-24.md"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Law firm breaches are now a client communications test",
+   "standfirst": "Four UK firms, among them Slater & Gordon and HCR Law, have confirmed cyber incidents while hackers threaten to publish stolen data, Non-Billable reports.",
+   "stories": [
+    "LN-20261223-013",
+    "LN-20261223-114",
+    "LN-20261223-019",
+    "LN-20261223-009",
+    "LN-20261223-028",
+    "LN-20261223-010",
+    "LN-20261223-027",
+    "LN-20261223-112",
+    "LN-20261223-048",
+    "LN-20261223-047",
+    "LN-20261223-012"
+   ],
+   "path": "editions/daily/2026-12-23.md"
+  },
+  {
    "date": "2026-12-22",
    "title": "AI-native law firms are being priced before they are proven",
    "standfirst": "Norm Law's chair says the AI-native firm is on track for Am Law 200 revenue levels in 2027, while Atticor seeks a $2.6bn Nasdaq listing for the management layer around seven personal injury firms.",
