@@ -2,6 +2,20 @@
  "schema_version": 1,
  "editions": [
   {
+   "date": "2026-12-25",
+   "title": "AI copyright cases now turn on evidence, not principle",
+   "standfirst": "Judge Chhabria's order letting Meta question the co-author of a market dilution paper puts the funding behind plaintiffs' evidence in play.",
+   "stories": [
+    "LN-20261225-030",
+    "LN-20261225-021",
+    "LN-20261225-028",
+    "LN-20261225-031",
+    "LN-20261225-041",
+    "LN-20261225-010"
+   ],
+   "path": "editions/daily/2026-12-25.md"
+  },
+  {
    "date": "2026-12-24",
    "title": "Courts are putting a price on unverified AI work",
    "standfirst": "Judges in New Jersey and at the Employment Appeal Tribunal are attaching specific consequences to AI in the papers put before them.",
