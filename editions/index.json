@@ -2,6 +2,26 @@
  "schema_version": 1,
  "editions": [
   {
+   "date": "2026-12-17",
+   "title": "Clio's $600m ARR tests whether AI sells best inside existing systems",
+   "standfirst": "Clio says annual recurring revenue has passed $600m, while the price law firms charge for AI-assisted work is still being argued out on the invoice.",
+   "stories": [
+    "LN-20261217-079",
+    "LN-20261217-152",
+    "LN-20261217-156",
+    "LN-20261217-049",
+    "LN-20261217-154",
+    "LN-20261217-131",
+    "LN-20261217-029",
+    "LN-20261217-036",
+    "LN-20261217-076",
+    "LN-20261217-091",
+    "LN-20261217-163",
+    "LN-20261217-030"
+   ],
+   "path": "editions/daily/2026-12-17.md"
+  },
+  {
    "date": "2026-12-16",
    "title": "Ministers stop resisting SRA access to privileged material",
    "standfirst": "Lord Chancellor Alex Norris has corrected his evidence to MPs on whether the SRA may read legally privileged material without client consent.",
