@@ -2,6 +2,26 @@
  "schema_version": 1,
  "editions": [
   {
+   "date": "2026-12-18",
+   "title": "Legora wins Wachtell and a chambers; renewal is the next fight",
+   "standfirst": "Legora's deals with Wachtell Lipton Rosen & Katz and Wilberforce Chambers show legal AI buying moving from pilot to standing contract.",
+   "stories": [
+    "LN-20261218-026",
+    "LN-20261218-061",
+    "LN-20261218-029",
+    "LN-20261218-161",
+    "LN-20261218-186",
+    "LN-20261218-019",
+    "LN-20261218-187",
+    "LN-20261218-036",
+    "LN-20261218-166",
+    "LN-20261218-034",
+    "LN-20261218-001",
+    "LN-20261218-088"
+   ],
+   "path": "editions/daily/2026-12-18.md"
+  },
+  {
    "date": "2026-12-17",
    "title": "Clio's $600m ARR tests whether AI sells best inside existing systems",
    "standfirst": "Clio says annual recurring revenue has passed $600m, while the price law firms charge for AI-assisted work is still being argued out on the invoice.",
