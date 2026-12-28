@@ -2,6 +2,39 @@
  "schema_version": 1,
  "editions": [
   {
+   "date": "2026-12-20",
+   "title": "Ofcom's worldwide revenue test survives Meta's challenge",
+   "standfirst": "The High Court has dismissed Meta Platforms' challenge to how Ofcom counts worldwide revenue for Online Safety Act fees and penalties.",
+   "stories": [
+    "LN-20261220-028",
+    "LN-20261220-005",
+    "LN-20261220-038",
+    "LN-20261220-006",
+    "LN-20261220-019",
+    "LN-20261220-003",
+    "LN-20261220-007",
+    "LN-20261220-037",
+    "LN-20261220-040"
+   ],
+   "path": "editions/daily/2026-12-20.md"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "Wolters Kluwer's €30m says incumbents prefer buying to building",
+   "standfirst": "Wolters Kluwer's reported €30m purchase of Dutch legal AI company Zeno puts a price on a European legal AI start-up.",
+   "stories": [
+    "LN-20261219-062",
+    "LN-20261219-030",
+    "LN-20261219-066",
+    "LN-20261219-070",
+    "LN-20261219-071",
+    "LN-20261219-072",
+    "LN-20261219-143",
+    "LN-20261219-116"
+   ],
+   "path": "editions/daily/2026-12-19.md"
+  },
+  {
    "date": "2026-12-18",
    "title": "Legora wins Wachtell and a chambers; renewal is the next fight",
    "standfirst": "Legora's deals with Wachtell Lipton Rosen & Katz and Wilberforce Chambers show legal AI buying moving from pilot to standing contract.",
