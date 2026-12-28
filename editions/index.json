@@ -2,6 +2,42 @@
  "schema_version": 1,
  "editions": [
   {
+   "date": "2026-12-22",
+   "title": "AI-native law firms are being priced before they are proven",
+   "standfirst": "Norm Law's chair says the AI-native firm is on track for Am Law 200 revenue levels in 2027, while Atticor seeks a $2.6bn Nasdaq listing for the management layer around seven personal injury firms.",
+   "stories": [
+    "LN-20261222-024",
+    "LN-20261222-078",
+    "LN-20261222-136",
+    "LN-20261222-014",
+    "LN-20261222-005",
+    "LN-20261222-137",
+    "LN-20261222-117",
+    "LN-20261222-150",
+    "LN-20261222-051",
+    "LN-20261222-031",
+    "LN-20261222-021"
+   ],
+   "path": "editions/daily/2026-12-22.md"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Small claims mediation stops being a pilot",
+   "standfirst": "The Civil Procedure Rule Committee's minutes show compulsory small claims mediation in England and Wales set to become permanent from October 2027.",
+   "stories": [
+    "LN-20261221-048",
+    "LN-20261221-047",
+    "LN-20261221-006",
+    "LN-20261221-014",
+    "LN-20261221-001",
+    "LN-20261221-055",
+    "LN-20261221-031",
+    "LN-20261221-029",
+    "LN-20261221-040"
+   ],
+   "path": "editions/daily/2026-12-21.md"
+  },
+  {
    "date": "2026-12-20",
    "title": "Ofcom's worldwide revenue test survives Meta's challenge",
    "standfirst": "The High Court has dismissed Meta Platforms' challenge to how Ofcom counts worldwide revenue for Online Safety Act fees and penalties.",
